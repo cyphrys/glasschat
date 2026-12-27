@@ -3,6 +3,12 @@
 All notable changes to Glasschat are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.2.2] — 2026-12-27
+
+### Changed
+- The developer name is now **Cyphrys**. The project moved to `github.com/cyphrys/glasschat`; the installer, app details and links use the new name.
+- Settings › About shows the developer.
+
 ## [1.2.1] — 2026-12-01
 
 ### Fixed
@@ -54,5 +60,6 @@ First public release.
 
 Private preview (not published): glass shell around WhatsApp Web with Acrylic/Mica/Tabbed backdrop, 8 themes, wallpaper, bubble colors, drag-and-drop send-as-document, command palette, quick replies, privacy blur, focus/wide/compact modes, mini mode, tray + unread badge, global hotkey, auto-save downloads, user CSS/JS extensions.
 
-[1.2.0]: https://github.com/MaxSpecterZero/glasschat/releases/tag/v1.2.0
-[1.1.0]: https://github.com/MaxSpecterZero/glasschat/releases/tag/v1.1.0
+[1.2.2]: https://github.com/cyphrys/glasschat/releases/tag/v1.2.2
+[1.2.0]: https://github.com/cyphrys/glasschat/releases/tag/v1.2.0
+[1.1.0]: https://github.com/cyphrys/glasschat/releases/tag/v1.1.0

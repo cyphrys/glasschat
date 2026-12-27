@@ -950,6 +950,7 @@ function renderTab() {
   }
   if (tab === 'about') {
     B.push(sec('Glasschat ' + VERSION));
+    B.push(h('p', { class: 'gx-note' }, 'Developed by Cyphrys · github.com/cyphrys/glasschat'));
     B.push(h('p', { style: { color: 'var(--t-fg2)' } }, 'A glass-styled desktop client that runs WhatsApp Web, with one-click document sending, themes, fonts, quick replies, notes, scheduling, app lock and extensions.'));
     B.push(h('p', { class: 'gx-note' }, 'Unofficial. Not affiliated with or endorsed by WhatsApp or Meta. Your messages stay in WhatsApp Web; Glasschat only changes how the page looks and adds tools. Settings, notes and PIN are stored on this PC. Fonts: Inter, Plus Jakarta Sans, Figtree, Manrope, Outfit (SIL Open Font License).'));
     B.push(h('div', { class: 'gx-acts' }, h('button', { class: 'gx-act', onclick: () => ipcRenderer.invoke('gx:open', 'data') }, icon('folder'), 'Open app data folder')));

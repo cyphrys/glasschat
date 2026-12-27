@@ -1,19 +1,19 @@
 {
   "name": "glasschat",
   "productName": "Glasschat",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "A fast, glass-styled Windows desktop client for WhatsApp Web: one-click original-quality file sending, themes, fonts, app lock, scheduling and extensions.",
   "main": "src/main.js",
-  "author": "MaxSpecterZero",
+  "author": "Cyphrys",
   "license": "MIT",
   "private": true,
-  "homepage": "https://maxspecterzero.github.io/glasschat/",
+  "homepage": "https://cyphrys.github.io/glasschat/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/MaxSpecterZero/glasschat.git"
+    "url": "https://github.com/cyphrys/glasschat.git"
   },
   "bugs": {
-    "url": "https://github.com/MaxSpecterZero/glasschat/issues"
+    "url": "https://github.com/cyphrys/glasschat/issues"
   },
   "keywords": [
     "whatsapp",
@@ -48,7 +48,7 @@
   "build": {
     "appId": "app.glasschat.desktop",
     "productName": "Glasschat",
-    "copyright": "Copyright (c) Glasschat contributors. Unofficial WhatsApp Web client.",
+    "copyright": "Copyright (c) 2026 Cyphrys and Glasschat contributors. Unofficial WhatsApp Web client.",
     "directories": {
       "output": "dist",
       "buildResources": "build"
@@ -62,7 +62,7 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "MaxSpecterZero",
+        "owner": "cyphrys",
         "repo": "glasschat",
         "releaseType": "release"
       }

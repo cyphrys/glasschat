@@ -7,12 +7,12 @@
 **WhatsApp Web, reimagined as a fast glass desktop app for Windows.**
 One-click original-quality file sending, themes, beautiful fonts, app lock, scheduling — and it stays out of your way.
 
-[![Latest release: v1.2.1](.github/badges/release.svg)](https://github.com/MaxSpecterZero/glasschat/releases/latest)
+[![Latest release: v1.2.2](.github/badges/release.svg)](https://github.com/cyphrys/glasschat/releases/latest)
 [![License: MIT](.github/badges/license.svg)](LICENSE)
 ![Windows 10 | 11](.github/badges/windows.svg)
 ![Electron 33](.github/badges/electron.svg)
 
-[**⬇ Download for Windows**](https://github.com/MaxSpecterZero/glasschat/releases/latest) · [Website](https://maxspecterzero.github.io/glasschat/) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/MaxSpecterZero/glasschat/issues/new/choose)
+[**⬇ Download for Windows**](https://github.com/cyphrys/glasschat/releases/latest) · [Website](https://cyphrys.github.io/glasschat/) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/cyphrys/glasschat/issues/new/choose)
 
 <img src="docs/assets/screens/01-main.png" alt="Glasschat main window with the Aurora glass theme" width="900">
 
@@ -77,11 +77,11 @@ Drop your own `.css` / `.js` files into the extensions folder and toggle them in
 | <img src="docs/assets/screens/04-command-palette.png" alt="Command palette"><br><sub>Command palette</sub> | <img src="docs/assets/screens/09-app-lock.png" alt="App lock screen"><br><sub>App lock</sub> |
 | <img src="docs/assets/screens/10-theme-rose.png" alt="Rosé theme"><br><sub>Rosé theme</sub> | <img src="docs/assets/screens/12-light-ocean.png" alt="Ocean theme in light mode"><br><sub>Ocean, light mode</sub> |
 
-More on the [website](https://maxspecterzero.github.io/glasschat/#screens).
+More on the [website](https://cyphrys.github.io/glasschat/#screens).
 
 ## Install
 
-1. Download **`Glasschat-Setup-x.y.z.exe`** (installer) or **`Glasschat-Portable-x.y.z.exe`** (no install) from [Releases](https://github.com/MaxSpecterZero/glasschat/releases/latest).
+1. Download **`Glasschat-Setup-x.y.z.exe`** (installer) or **`Glasschat-Portable-x.y.z.exe`** (no install) from [Releases](https://github.com/cyphrys/glasschat/releases/latest).
 2. Windows SmartScreen may warn because the build isn't code-signed: **More info › Run anyway**.
 3. Scan the QR code with WhatsApp on your phone (*Linked devices*) — exactly like web.whatsapp.com.
 
@@ -106,7 +106,7 @@ Updating keeps your login, settings, notes and PIN (`%APPDATA%\Glasschat`).
 ## Build from source
 
 ```bash
-git clone https://github.com/MaxSpecterZero/glasschat.git
+git clone https://github.com/cyphrys/glasschat.git
 cd glasschat
 npm install          # also bundles fonts into src/fonts.css
 npm start            # run
@@ -129,7 +129,7 @@ No. It's the regular WhatsApp Web page with a different skin and helper tools. S
 
 <details><summary><b>Something looks off after a WhatsApp update.</b></summary>
 
-WhatsApp changes its web page often. Open an [issue](https://github.com/MaxSpecterZero/glasschat/issues/new/choose); meanwhile you can patch it in Settings › Extensions › Custom CSS.
+WhatsApp changes its web page often. Open an [issue](https://github.com/cyphrys/glasschat/issues/new/choose); meanwhile you can patch it in Settings › Extensions › Custom CSS.
 </details>
 
 <details><summary><b>Voice and video calls?</b></summary>

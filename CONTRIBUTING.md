@@ -5,7 +5,7 @@ Thanks for helping! Bug reports, theme ideas and pull requests are all welcome.
 ## Quick start
 
 ```bash
-git clone https://github.com/MaxSpecterZero/glasschat.git
+git clone https://github.com/cyphrys/glasschat.git
 cd glasschat
 npm install        # also bundles the fonts into src/fonts.css
 npm start          # run the app
